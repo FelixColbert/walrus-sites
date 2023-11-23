@@ -25,4 +25,3 @@ ReactDOM.createRoot(document.getElementById("root")!).render(
     </Theme>
   </React.StrictMode>,
 );
-
